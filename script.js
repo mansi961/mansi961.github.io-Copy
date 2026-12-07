@@ -1,16 +1,13 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector("#navigation");
 
 menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
+    navigation.classList.toggle("open");
 });
 
-navLinks.querySelectorAll("a").forEach((link) => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
+document.querySelectorAll("#navigation a").forEach(link => {
+    link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+    });
 });
-
-document.getElementById("year").textContent = new Date().getFullYear();
