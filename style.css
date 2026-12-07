@@ -1,4 +1,8 @@
 
+/* ==============================
+   GENERAL STYLES
+============================== */
+
 * {
     margin: 0;
     padding: 0;
@@ -16,6 +20,10 @@ body {
     color: #26342c;
     line-height: 1.7;
 }
+
+/* ==============================
+   HEADER AND NAVIGATION
+============================== */
 
 header {
     max-width: 1150px;
@@ -47,6 +55,7 @@ nav a {
     color: #526356;
     font-weight: 600;
     font-size: 14px;
+    transition: color 0.3s ease;
 }
 
 nav a:hover {
@@ -56,6 +65,10 @@ nav a:hover {
 .menu-toggle {
     display: none;
 }
+
+/* ==============================
+   HERO SECTION
+============================== */
 
 .hero {
     max-width: 1100px;
@@ -113,6 +126,12 @@ nav a:hover {
     border-radius: 6px;
     text-decoration: none;
     font-weight: 600;
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.button:hover {
+    background: #304b37;
+    transform: translateY(-2px);
 }
 
 .button.outline {
@@ -121,8 +140,29 @@ nav a:hover {
     color: #405d48;
 }
 
+.button.outline:hover {
+    background: #405d48;
+    color: white;
+}
+
+/* ==============================
+   PROFILE PHOTO
+============================== */
+
 .profile {
     text-align: center;
+}
+
+.profile-photo {
+    width: 280px;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 48% 48% 24px 24px;
+    border: 6px solid #dce7dc;
+    box-shadow: 0 15px 35px rgba(40, 65, 45, 0.12);
+    display: block;
+    margin: auto;
 }
 
 .initials {
@@ -144,6 +184,10 @@ nav a:hover {
     color: #526b57;
 }
 
+/* ==============================
+   GENERAL SECTIONS
+============================== */
+
 .section {
     max-width: 1050px;
     margin: auto;
@@ -155,6 +199,10 @@ nav a:hover {
     font-size: 35px;
     margin-bottom: 25px;
 }
+
+/* ==============================
+   ABOUT SECTION
+============================== */
 
 .about {
     display: grid;
@@ -190,6 +238,10 @@ nav a:hover {
     margin: 0;
 }
 
+/* ==============================
+   PROJECTS SECTION
+============================== */
+
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -203,6 +255,14 @@ nav a:hover {
     border: 1px solid #e1e8df;
     border-radius: 12px;
     padding: 25px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover,
+.experience-card:hover,
+.skill-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(38, 52, 44, 0.07);
 }
 
 .project-card > span,
@@ -243,6 +303,10 @@ nav a:hover {
     font-weight: 700;
 }
 
+/* ==============================
+   ACHIEVEMENTS SECTION
+============================== */
+
 .achievement-card {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -251,6 +315,7 @@ nav a:hover {
     background: #e9efe8;
     padding: 30px;
     border-radius: 14px;
+    margin-bottom: 25px;
 }
 
 .award-date {
@@ -280,7 +345,7 @@ nav a:hover {
     height: auto;
     border-radius: 7px;
     border: 1px solid #d5ded4;
-    box-shadow: 0 10px 25px #26342c20;
+    box-shadow: 0 10px 25px rgba(38, 52, 44, 0.12);
 }
 
 .certificate-link {
@@ -288,6 +353,14 @@ nav a:hover {
     font-weight: 700;
     text-decoration: none;
 }
+
+.certificate-link:hover {
+    text-decoration: underline;
+}
+
+/* ==============================
+   EXPERIENCE AND EDUCATION
+============================== */
 
 .experience-grid,
 .skills-grid {
@@ -310,10 +383,18 @@ nav a:hover {
     margin-bottom: 9px;
 }
 
+/* ==============================
+   SKILLS SECTION
+============================== */
+
 .skill-card h3 {
     font-size: 17px;
     color: #405d48;
 }
+
+/* ==============================
+   CONTACT SECTION
+============================== */
 
 .contact-box {
     background: #e9efe8;
@@ -341,7 +422,16 @@ nav a:hover {
     border-radius: 6px;
     font-weight: 600;
     font-size: 14px;
+    transition: background 0.3s ease;
 }
+
+.contact-links a:hover {
+    background: #304b37;
+}
+
+/* ==============================
+   FOOTER
+============================== */
 
 footer {
     text-align: center;
@@ -351,7 +441,12 @@ footer {
     font-size: 13px;
 }
 
+/* ==============================
+   TABLET AND MOBILE RESPONSIVE
+============================== */
+
 @media (max-width: 750px) {
+
     header {
         flex-wrap: wrap;
     }
@@ -392,6 +487,11 @@ footer {
         font-size: 36px;
     }
 
+    .profile-photo {
+        width: 220px;
+        height: 260px;
+    }
+
     .project-grid,
     .experience-grid,
     .skills-grid {
@@ -400,6 +500,10 @@ footer {
 
     .section {
         padding: 45px 22px;
+    }
+
+    .section h2 {
+        font-size: 29px;
     }
 
     .stats {
@@ -412,5 +516,28 @@ footer {
 
     .contact-box {
         padding: 28px 20px;
+    }
+}
+
+/* ==============================
+   SMALL MOBILE SCREENS
+============================== */
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-card {
+        padding: 20px;
+    }
+
+    .achievement-card h3 {
+        font-size: 22px;
     }
 }
