@@ -723,5 +723,50 @@ footer {
     .project-image {
         height: 190px;
     }
+   ```css
+/* =====================================
+   CHRYSALIS PROJECT PHOTO GALLERY
+===================================== */
+
+.project-gallery {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #e1e8df;
+}
+
+.project-gallery h4 {
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    color: #405d48;
+    margin-bottom: 15px;
+}
+
+.project-gallery img {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+    object-position: center;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    border: 1px solid #dce5dc;
+    background: #f7f8f4;
+    box-shadow: 0 5px 15px rgba(38, 52, 44, 0.06);
+}
+
+/* MOBILE PHOTO GALLERY */
+
+@media (max-width: 600px) {
+
+    .project-gallery {
+        margin-top: 22px;
+    }
+
+    .project-gallery img {
+        max-height: 280px;
+    }
+
+}
+
 
 }
